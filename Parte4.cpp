@@ -3,7 +3,7 @@
 #include <clocale>
 using namespace std;
 int main() {
-    // Configura a acentuaÁ„o para o terminal no Dev-C++ (Windows)
+    // Configura a acentua√ß√£o para o terminal no Dev-C++ (Windows)
     setlocale(LC_ALL, "Portuguese");
 
     float temperatura[10];
@@ -12,7 +12,7 @@ int main() {
     cout << "=== INVESTIGACAO DO ARRAY (TEMPERATURAS) ===" << endl;
     cout << "Por favor, insira as 10 leituras de temperatura: (use ponto)\n" << endl;
     
-    // Recebe as 10 temperaturas e acumula os valores para calcular a mÈdia
+    // Recebe as 10 temperaturas e acumula os valores para calcular a m√©dia
     for (int i = 0; i < 10; i++) {
         cout << "Temperatura [" << i << "]: ";
         cin >> temperatura[i];
@@ -31,10 +31,10 @@ int main() {
     }
     cout << endl;
     
-    // Calcula a mÈdia das temperaturas armazenadas
+    // Calcula a m√©dia das temperaturas armazenadas
     float media = soma / 10.0;
     
-    // Identifica o maior e o menor valor e seus respectivos Ìndices
+    // Identifica o maior e o menor valor e seus respectivos √≠ndices
     float maior = temperatura[0];
     float menor = temperatura[0];
     int indiceMaior = 0;
@@ -52,7 +52,7 @@ int main() {
         }
     }
     
-    // Conta quantos valores do array est„o acima da mÈdia
+    // Conta quantos valores do array est√£o acima da m√©dia
     int acimaDaMedia = 0;
     for (int i = 0; i < 10; i++) {
         if (temperatura[i] > media) {
@@ -60,14 +60,14 @@ int main() {
         }
     }
     
-    // Exibe os resultados da an·lise das temperaturas
+    // Exibe os resultados da an√°lise das temperaturas
     cout << "\n--- Resultados da Analise ---" << endl;
     cout << "Media das temperaturas: " << fixed << setprecision(2) << media << " oC" << endl;
     cout << "Maior temperatura:      " << fixed << setprecision(1) << maior << " oC (no Indice " << indiceMaior << ")" << endl;
     cout << "Menor temperatura:      " << fixed << setprecision(1) << menor << " oC (no Indice " << indiceMenor << ")" << endl;
     cout << "Valores acima da media:  " << acimaDaMedia << " leitura(s)" << endl;
     
-    // Apresenta o relatÛrio das operaÁıes realizadas no array
+    // Apresenta o relat√≥rio das opera√ß√µes realizadas no array
     cout << "\n--- Relatorio de Operacoes de Percurso ---" << endl;
     cout << "1. Leitura/Soma de Dados: 10 operacoes de acesso (1 percurso completo)." << endl;
     cout << "2. Exibicao de Dados:     10 operacoes de leitura (1 percurso completo)." << endl;
@@ -77,10 +77,9 @@ int main() {
     cout << "Complexidade de tempo do algoritmo: O(n), onde n = 10 elementos." << endl;
     cout << "======================================================" << endl;
     
-    // MantÈm a janela aberta no Dev-C++ (Windows)
+
     cout << "\nPressione Enter para fechar o programa..." << endl;
     cin.ignore();
     cin.get();
-    
     return 0;
 }
