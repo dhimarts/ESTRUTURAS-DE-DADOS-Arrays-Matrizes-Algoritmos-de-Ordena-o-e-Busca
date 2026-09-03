@@ -11,11 +11,7 @@ void configurarConsole() {
     #endif
     setlocale(LC_ALL, "Portuguese");
 }
-
-// =====================================================================
-// PARTE 2: EXPERIMENTO DE ORDENAÇÃO (BUBBLE VS QUICK)
-// =====================================================================
-
+// PARTE 2: EXPERIMENTO DE ORDENAÃ‡ÃƒO (BUBBLE VS QUICK)
 struct Metricas {
     long long comparacoes = 0;
     long long trocas = 0;
@@ -100,11 +96,11 @@ void rodarExperimento(int n) {
 }
 
 void executarParte2() {
-    // Configura semente fixa para reprodutibilidade igual aos relatórios
+    // Configura semente fixa para reprodutibilidade igual aos relatÃ³rios
     srand(42);
 
     cout << "\n==========================================================" << endl;
-    cout << "     PARTE 2 - EXPERIMENTO DE ORDENAÇÃO (BUBBLE VS QUICK)" << endl;
+    cout << "     PARTE 2 - EXPERIMENTO DE ORDENAÃ‡ÃƒO (BUBBLE VS QUICK)" << endl;
     cout << "==========================================================" << endl;
     cout << "Tamanho\t| Bubble Comp\t| Bubble Trocas\t| Quick Comp\t| Quick Mov" << endl;
     cout << "---------------------------------------------------------------------------" << endl;
@@ -115,11 +111,7 @@ void executarParte2() {
 
     cout << "==========================================================\n" << endl;
 }
-
-// =====================================================================
-// PARTE 3: INVESTIGAÇÃO DE BUSCA EM MATRIZES
-// =====================================================================
-
+// PARTE 3: INVESTIGAÃ‡ÃƒO DE BUSCA EM MATRIZES
 void realizarBusca2x2(int matriz[2][2], int target, const string& cenario) {
     int comparacoes = 0;
     bool encontrado = false;
@@ -140,13 +132,13 @@ void realizarBusca2x2(int matriz[2][2], int target, const string& cenario) {
     }
 
     cout << "---------------------------------------------" << endl;
-    cout << "Matriz 2x2 (4 elementos) | Cenário: " << cenario << endl;
+    cout << "Matriz 2x2 (4 elementos) | CenÃ¡rio: " << cenario << endl;
     if (encontrado) {
         cout << "-> Valor " << target << " encontrado em [" << linhaAchada << "][" << colunaAchada << "]" << endl;
     } else {
-        cout << "-> Valor " << target << " Não encontrado na matriz." << endl;
+        cout << "-> Valor " << target << " NÃ£o encontrado na matriz." << endl;
     }
-    cout << "-> Comparações realizadas: " << comparacoes << endl;
+    cout << "-> ComparaÃ§Ãµes realizadas: " << comparacoes << endl;
 }
 
 void realizarBusca10x10(int matriz[10][10], int target, const string& cenario) {
@@ -169,13 +161,13 @@ void realizarBusca10x10(int matriz[10][10], int target, const string& cenario) {
     }
 
     cout << "---------------------------------------------" << endl;
-    cout << "Matriz 10x10 (100 elementos) | Cenário: " << cenario << endl;
+    cout << "Matriz 10x10 (100 elementos) | CenÃ¡rio: " << cenario << endl;
     if (encontrado) {
         cout << "-> Valor " << target << " encontrado em [" << linhaAchada << "][" << colunaAchada << "]" << endl;
     } else {
-        cout << "-> Valor " << target << " Não encontrado na matriz." << endl;
+        cout << "-> Valor " << target << " NÃ£o encontrado na matriz." << endl;
     }
-    cout << "-> Comparações realizadas: " << comparacoes << endl;
+    cout << "-> ComparaÃ§Ãµes realizadas: " << comparacoes << endl;
 }
 
 void realizarBusca100x100(int matriz[100][100], int target, const string& cenario) {
@@ -198,18 +190,18 @@ void realizarBusca100x100(int matriz[100][100], int target, const string& cenari
     }
 
     cout << "---------------------------------------------" << endl;
-    cout << "Matriz 100x100 (10.000 elementos) | Cenário: " << cenario << endl;
+    cout << "Matriz 100x100 (10.000 elementos) | CenÃ¡rio: " << cenario << endl;
     if (encontrado) {
         cout << "-> Valor " << target << " encontrado em [" << linhaAchada << "][" << colunaAchada << "]" << endl;
     } else {
-        cout << "-> Valor " << target << " Não encontrado na matriz." << endl;
+        cout << "-> Valor " << target << " NÃ£o encontrado na matriz." << endl;
     }
-    cout << "-> Comparações realizadas: " << comparacoes << endl;
+    cout << "-> ComparaÃ§Ãµes realizadas: " << comparacoes << endl;
 }
 
 void executarParte3() {
     cout << "\n==========================================================" << endl;
-    cout << "      PARTE 3 - INVESTIGAÇÃO DE BUSCA EM MATRIZES" << endl;
+    cout << "      PARTE 3 - INVESTIGAÃ‡ÃƒO DE BUSCA EM MATRIZES" << endl;
     cout << "==========================================================" << endl << endl;
 
     // 1. Inicializacao das Matrizes
@@ -254,11 +246,7 @@ void executarParte3() {
 
     cout << "==========================================================" << endl;
 }
-
-// =====================================================================
-// PARTE 4: INVESTIGAÇÃO DO ARRAY (TEMPERATURAS)
-// =====================================================================
-
+// PARTE 4: INVESTIGAÃ‡ÃƒO DO ARRAY (TEMPERATURAS)
 void executarParte4() {
     float temperatura[10];
     float soma = 0.0;
@@ -272,7 +260,7 @@ void executarParte4() {
     for (int i = 0; i < 10; i++) {
         cout << "Temperatura [" << i << "]: ";
         cin >> temperatura[i];
-        soma += temperatura[i]; // Acumula para o cálculo da media
+        soma += temperatura[i]; // Acumula para o cÃ¡lculo da media
     }
     
     // 2. Mostrar todos os elementos armazenados
@@ -287,7 +275,7 @@ void executarParte4() {
     }
     cout << endl;
     
-    // 3. Calcular a média
+    // 3. Calcular a mÃ©dia
     float media = soma / 10.0;
     
     // 4, 5, 6 e 7. Identificar maior, menor e seus indices
@@ -308,7 +296,7 @@ void executarParte4() {
         }
     }
     
-    // 8. Contar quantos valores estão acima da média
+    // 8. Contar quantos valores estÃ£o acima da mÃ©dia
     int acimaDaMedia = 0;
     for (int i = 0; i < 10; i++) {
         if (temperatura[i] > media) {
@@ -332,22 +320,18 @@ void executarParte4() {
     cout << "Complexidade de tempo do algoritmo: O(n), onde n = 10 elementos." << endl;
     cout << "======================================================\n" << endl;
 }
-
-// =====================================================================
 // PARTE 5: MATRIZ DE MONITORAMENTO DE SENSORES
-// =====================================================================
-
 void executarParte5() {
     // Configura semente com tempo real apenas para esta parte (variabilidade)
     srand(time(NULL));
 
     float sensores[5][24];
 
-    // Preenchimento automático com simulação de temperaturas diurnas realistas (entre 15.0°C e 34.0°C)
-    // Evita que o usuário tenha que digitar 120 valores.
+    // Preenchimento automÃ¡tico com simulaÃ§Ã£o de temperaturas diurnas realistas (entre 15.0Â°C e 34.0Â°C)
+    // Evita que o usuÃ¡rio tenha que digitar 120 valores.
     for (int i = 0; i < 5; i++) {
         for (int j = 0; j < 24; j++) {
-            // Cria uma variação de temperatura baseada na hora do dia (mais frio na madrugada, mais quente a tarde)
+            // Cria uma variaÃ§Ã£o de temperatura baseada na hora do dia (mais frio na madrugada, mais quente a tarde)
             float baseTemp = 20.0f;
             if (j >= 6 && j <= 16) {
                 baseTemp += (j - 6) * 1.2f; 
@@ -356,7 +340,7 @@ void executarParte5() {
             } else {
                 baseTemp -= (6 - j) * 0.8f; 
             }
-            // Adiciona uma pequena variação aleatória de acordo com o sensor
+            // Adiciona uma pequena variaÃ§Ã£o aleatÃ³ria de acordo com o sensor
             float variacao = (rand() % 30) / 10.0f - 1.5f + (i * 0.5f);
             sensores[i][j] = baseTemp + variacao;
         }
@@ -366,7 +350,7 @@ void executarParte5() {
     cout << "       PARTE 5: MONITORAMENTO DE SENSORES (MATRIZ 5x24)" << endl;
     cout << "=====================================================================" << endl << endl;
 
-    // 1. Calcular a média das 24 medições de cada um dos 5 sensores
+    // 1. Calcular a mÃ©dia das 24 mediÃ§Ãµes de cada um dos 5 sensores
     cout << "--- 1. Medias de Temperatura por Sensor ---" << endl;
     float somasSensores[5] = {0};
     for (int i = 0; i < 5; i++) {
@@ -378,7 +362,7 @@ void executarParte5() {
     }
     cout << endl;
 
-    // 2, 3 e 4. Maior temperatura, Sensor responsável e Horário da ocorrência
+    // 2, 3 e 4. Maior temperatura, Sensor responsÃ¡vel e HorÃ¡rio da ocorrÃªncia
     float maiorTemp = sensores[0][0];
     int sensorMaior = 0;
     int horarioMaior = 0;
@@ -398,7 +382,7 @@ void executarParte5() {
     cout << "Sensor responsavel:           Sensor " << sensorMaior + 1 << endl;
     cout << "Horario da ocorrencia:        " << horarioMaior << ":00 h" << endl << endl;
 
-    // 5. Média geral de todas as 120 medições
+    // 5. MÃ©dia geral de todas as 120 mediÃ§Ãµes
     float somaGeral = 0;
     for (int i = 0; i < 5; i++) {
         somaGeral += somasSensores[i];
@@ -471,7 +455,7 @@ int main() {
                 cout << "\n[ERRO] Opcao invalida! Digite um numero de 1 a 5." << endl;
         }
 
-        // Sistema de pausa amigável entre execuções (exceto para a opção de saída)
+        // Sistema de pausa amigÃ¡vel entre execuÃ§Ãµes (exceto para a opÃ§Ã£o de saÃ­da)
         if (opcao != 1 && opcao != -1) {
             cout << "\nPressione qualquer tecla para voltar ao menu...";
             cin.ignore();
