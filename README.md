@@ -1,25 +1,63 @@
-# ESTRUTURAS DE DADOS - Arrays, Matrizes, Algoritmos de Ordenação e Busca
+# 📊 Estruturas de Dados e Análise de Algoritmos em C++
 
 ## 📌 Descrição
-Projeto acadêmico desenvolvido na disciplina de Estruturas de Dados com o objetivo de investigar experimentalmente o comportamento de estruturas de dados e algoritmos fundamentais.
-O sistema realiza testes práticos para medir, comparar e interpretar o volume de operações (comparações e trocas) realizadas por algoritmos de ordenação e algoritmos de busca em arrays de tamanhos variados e matrizes multidimensionais.
+
+Projeto acadêmico desenvolvido na disciplina de Estruturas de Dados, utilizando C++ para aplicar e analisar conceitos relacionados a arrays, matrizes, algoritmos de ordenação, busca e complexidade computacional.
+
+O projeto reúne diferentes experimentos práticos para observar como o tamanho da entrada e a escolha do algoritmo influenciam a quantidade de operações realizadas durante a execução.
 
 ## 🎯 Objetivo
-Analisar empiricamente a relação entre o tamanho da entrada de dados, o número de operações computacionais executadas e a complexidade teórica dos algoritmos (notação Big-O), demonstrando que dois códigos podem produzir o mesmo resultado final e, ainda assim, apresentar desempenhos completamente diferentes.
+
+Aplicar conceitos fundamentais de Estruturas de Dados por meio da implementação de algoritmos e da análise prática de seu comportamento, comparando diferentes formas de organização, busca e processamento de dados.
 
 ## 🛠️ Tecnologias Utilizadas
-- C++
-- IDE DEV C++
+
+* C++
+* Dev-C++
 
 ## ⚙️ Funcionalidades
-- Pesquisa e Comparação Teórica: Levantamento técnico-científico do funcionamento, vantagens, limitações e complexidade (melhor caso, médio caso e pior caso) dos algoritmos Bubble Sort e Quick Sort.
-- Experimento de Ordenação Prática: Ordenação isonômica de conjuntos numéricos de tamanhos 10, 20 e 1.000 elementos, mensurando e comparando as quantidades exatas de comparações e trocas ocorridas.
-- Investigação de Busca em Matrizes: Implementação de um algoritmo de busca sequencial bidimensional utilizando loops aninhados para analisar o comportamento de localização de dados (início, fim e inexistente) em matrizes de tamanhos 2x2, 10x10 e 100x100.
-- Hands On 1 (Análise de Array): Vetor estático de 10 posições para leitura de temperaturas, exibição de elementos, cálculo de média, detecção de extremos (maior, menor e seus índices) e quantificação de percursos.
-- Hands On 2 (Monitoramento Matricial): Sistema simulado de monitoramento para 5 sensores ao longo das 24 horas do dia (matriz 5x24), determinando médias individuais, média geral de todas as medições, picos térmicos (com identificação de sensor e horário) e filtragem de leituras acima de limites térmicos definidos.
+
+* Comparação entre os algoritmos Bubble Sort e Quick Sort
+* Contagem de comparações e trocas realizadas durante a ordenação
+* Testes com arrays de diferentes tamanhos
+* Busca sequencial em matrizes
+* Testes de busca em matrizes 2x2, 10x10 e 100x100
+* Manipulação e análise de dados armazenados em arrays
+* Cálculo de média, maior e menor valor em conjuntos de temperaturas
+* Identificação de valores acima da média
+* Simulação de monitoramento utilizando matriz de sensores
+* Cálculo de médias individuais e média geral dos sensores
+* Identificação de picos de temperatura
+* Menu interativo reunindo os diferentes experimentos do projeto
+
+## 🧩 Estrutura do Projeto
+
+O projeto foi dividido em diferentes etapas práticas:
+
+### 🔹 Ordenação
+
+Implementação e comparação dos algoritmos **Bubble Sort** e **Quick Sort**, analisando a quantidade de comparações e trocas realizadas em conjuntos de diferentes tamanhos.
+
+### 🔹 Busca em Matrizes
+
+Implementação de busca sequencial utilizando loops aninhados, analisando diferentes cenários de busca em matrizes de tamanhos variados.
+
+### 🔹 Análise de Arrays
+
+Utilização de um array para armazenar temperaturas, permitindo calcular média, maior e menor valor, posições dos extremos e quantidade de valores acima da média.
+
+### 🔹 Monitoramento com Matrizes
+
+Simulação de cinco sensores realizando medições durante 24 horas, utilizando uma matriz 5x24 para calcular médias, identificar picos de temperatura e verificar medições acima de um limite definido.
 
 ## 📚 Aprendizados
-- Análise Empírica de Complexidade: Compreensão de como o tamanho da entrada de dados afeta exponencialmente o número de operações no Bubble Sort $O(n^2)$ comparado ao crescimento controlado do Quick Sort $O(n \log n)$.
-- Manipulação de Memória e Estruturas de Dados: Uso prático de arrays de tamanho fixo, vetores dinâmicos, e matrizes bidimensionais para representação de dados multidimensionais estruturados.
-- Lógica de Loops Aninhados: Aplicação e entendimento do papel dos índices [i][j] em loops aninhados necessários para percorrer de forma sequencial todas as posições de uma matriz.
-- Critério de Eficiência Algorítmica: Aprendizado de que a velocidade de um software em produção depende fundamentalmente do design do algoritmo selecionado e do volume de operações executadas, não apenas do poder de processamento do hardware.
+
+* Manipulação de arrays e matrizes em C++
+* Implementação de algoritmos de ordenação
+* Aplicação de algoritmos de busca
+* Utilização de loops simples e aninhados
+* Comparação entre Bubble Sort e Quick Sort
+* Análise da quantidade de operações executadas por um algoritmo
+* Introdução à análise de complexidade e notação Big-O
+* Organização de problemas maiores em funções
+* Aplicação de estruturas de dados em situações práticas
